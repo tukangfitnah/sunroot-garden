@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunroot Garden — game berkebun</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #16210f; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #7ec850; image-rendering: auto; }
+  #hint { color: #cfe3b8; font: 13px system-ui, sans-serif; text-align: center; padding: 8px 0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">Sunroot Garden — WASD/panah gerak &nbsp;•&nbsp; 1–6 alat &nbsp;•&nbsp; klik bed untuk beraksi &nbsp;•&nbsp; M pasar &nbsp;•&nbsp; N tidur &nbsp;•&nbsp; P jeda</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
